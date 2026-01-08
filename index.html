@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>ZoyaasWear | Jewelry Store</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>ZoyaasWear</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="#products">Jewelry</a>
+        <a href="cart.html">Cart (<span id="cart-count">0</span>)</a>
+        <a href="login.html">Login</a>
+        <a href="signup.html">Signup</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div>
+        <h2>Luxury Jewelry Collection</h2>
+        <p>Elegant • Unique • Premium</p>
+    </div>
+</section>
+
+<section id="products" class="products">
+    <h2>Our Jewelry</h2>
+
+    <div class="product">
+        <img src="swatch.jpg.jpg">
+        <h3>all items</h3>
+        <p>Rs. 5,000</p>
+        <button onclick="addToCart('Gold Ring',5000)">Add to Cart</button>
+    </div>
+
+    <div class="product">
+        <img src="neclace.jpg.jpg">
+        <h3>Necklace with rings</h3>
+        <p>Rs. 1000</p>
+        <button onclick="addToCart('Necklace',1000)">Add to Cart</button>
+    </div>
+
+    <div class="product">
+        <img src="many.jpg.jpg">
+        <h3>Earrings pairs</h3>
+        <p>Rs. 3,000</p>
+        <button onclick="addToCart('Earrings',3000)">Add to Cart</button>
+    </div>
+
+    <div class="product">
+        <img src="white.jpg.jpg">
+        <h3>bracelet</h3>
+        <p>Rs. 1000</p>
+        <button onclick="addToCart('Gold Ring',1000)">Add to Cart</button>
+    </div>
+
+    <div class="product">
+        <img src="gold.jpg.jpg">
+        <h3>bengles</h3>
+        <p>Rs. 1000</p>
+        <button onclick="addToCart('',1000)">Add to Cart</button>
+    </div>
+
+    <div class="product">
+        <img src="black.jpg.jpg">
+        <h3>pendend</h3>
+        <p>Rs. 1000</p>
+        <button onclick="addToCart('',1000)">Add to Cart</button>
+    </div>
+
+    <div class="product">
+        <img src="bwatch.jpg">
+        <h3>watch</h3>
+        <p>Rs. 1500</p>
+        <button onclick="addToCart('',1500)">Add to Cart</button>
+    </div> 
+
+    <div class="product">
+        <img src="rings.jpg.jpg">
+        <h3> stone rings</h3>
+        <p>Rs. 1000</p>
+        <button onclick="addToCart('',1000)">Add to Cart</button>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 ZoyaasWear | All Rights Reserved</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
